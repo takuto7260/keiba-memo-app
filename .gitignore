@@ -1,0 +1,20 @@
+# Java / Maven
+backend/keiba-memo/target/
+backend/keiba-memo/.mvn/
+backend/keiba-memo/.idea/
+backend/keiba-memo/.project
+backend/keiba-memo/.classpath
+
+# Node / React
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+
+# 共通
+**/.DS_Store
+**/.vscode/
+**/.idea/
+
+# 環境依存・秘密情報
+**/.env
+**/application-local.properties
